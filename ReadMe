@@ -53,7 +53,7 @@ The backend should then send a response confirming that the file was successfull
 Start the server using Node.js. Open your browser and navigate to the local server address (e.g., http://localhost:3000). Use the upload form to select a file and submit it. Verify that the file appears in the 'uploads' folder and that a success message is displayed.
 
 8. Optional Improvements
-- Restrict uploads to specific file types (e.g., images only)
+- Restrict uploads to specific file types (e.g., images only)8000,
 - Limit the maximum file size for uploads
 - Store uploaded file information in a database (e.g., MongoDB or MySQL)
 - Display uploaded files in a gallery view
