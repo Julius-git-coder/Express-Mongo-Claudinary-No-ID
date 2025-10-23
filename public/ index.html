@@ -8,7 +8,7 @@
 </head>
 <body class="font-sans max-w-xl mx-auto mt-12 p-5 bg-gray-100">
     <div class="bg-white p-8 rounded-lg shadow-md">
-        <h1 class="text-gray-800 mb-5 text-xl">📤 Upload User with File</h1>
+        <h1 class="text-gray-800 mb-5 text-xl"> Upload User with File</h1>
         
         <form id="uploadForm">
             <div class="mb-5">
@@ -32,7 +32,7 @@
         <div id="response" class="mt-5 p-4 rounded-md border hidden"></div>
         
         <div class="mt-8 p-5 bg-gray-50 rounded-md">
-            <h2 class="text-gray-800 mb-4 text-lg font-semibold">👥 Users List</h2>
+            <h2 class="text-gray-800 mb-4 text-lg font-semibold">Users List</h2>
             <button onclick="loadUsers()" class="w-auto bg-blue-500 text-white py-2 px-4 rounded cursor-pointer mb-4 hover:bg-blue-600">Refresh List</button>
             <div id="usersList"></div>
         </div>
@@ -96,9 +96,9 @@
                     <div class="p-2.5 mb-2.5 bg-white rounded-md border border-gray-300">
                         <strong class="font-semibold text-gray-800">${user.name}</strong> - Age: ${user.age}
                         ${user.file ? `
-                            <button class="bg-blue-500 text-white py-1 px-4 rounded cursor-pointer ml-2.5 hover:bg-blue-600" onclick="downloadFile('${user._id}')">📥 Download File</button>
+                            <button class="bg-blue-500 text-white py-1 px-4 rounded cursor-pointer ml-2.5 hover:bg-blue-600" onclick="downloadFile('${user._id}')"> Download File</button>
                         ` : '<span class="text-gray-400">(No file)</span>'}
-                        <button class="bg-red-500 text-white py-1 px-4 rounded cursor-pointer ml-2.5 hover:bg-red-600" onclick="deleteUser('${user._id}')">🗑️ Delete</button>
+                        <button class="bg-red-500 text-white py-1 px-4 rounded cursor-pointer ml-2.5 hover:bg-red-600" onclick="deleteUser('${user._id}')"> Delete</button>
                     </div>
                 `).join('');
             } catch (error) {

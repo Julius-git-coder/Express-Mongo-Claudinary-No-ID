@@ -78,7 +78,7 @@ const userSchema = new mongoose.Schema({
 const UserModel = mongoose.model("users", userSchema);
 
 app.get("/", (req, res) => {
-  res.send("✅ Server is working!");
+  res.send(" Server is working!");
 });
 
 // Get all users
